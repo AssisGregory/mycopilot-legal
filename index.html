@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — MyCopilot Scanner</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1f2937;
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h1, h2 { color: #0f172a; }
+    h1 { border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+    h2 { margin-top: 28px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; }
+    th { background-color: #f1f5f9; }
+    hr { margin: 44px 0; border: 0; border-top: 1px solid #cbd5e1; }
+    .meta { color: #475569; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+
+  <h1>Política de Privacidade — MyCopilot Scanner</h1>
+  <p class="meta"><strong>Última atualização:</strong> 01/12/2026 &middot; <strong>Contato:</strong> <a href="mailto:mycopilotscanner@gmail.com">mycopilotscanner@gmail.com</a></p>
+
+  <p>O <strong>MyCopilot Scanner</strong> (<code>com.mycopilot.obdscanner</code>) lê dados do seu veículo por meio de um adaptador OBD2 (ELM327) e os exibe no celular e no Android Auto. Esta política explica quais dados o app usa e como.</p>
+
+  <h2>Resumo</h2>
+  <ul>
+    <li><strong>Não coletamos dados pessoais em servidores próprios.</strong> O código do app não faz conexões de rede e não contém anúncios, rastreadores ou SDKs de análise. A única biblioteca que usa a internet é a <strong>Google Play Billing Library</strong>, necessária para a compra do Pro (veja "Compras").</li>
+    <li>Tudo o que o app lê ou você digita fica <strong>somente no armazenamento do próprio app</strong>, no seu aparelho.</li>
+  </ul>
+
+  <h2>Dados processados no aparelho</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Dado</th>
+        <th>Para quê</th>
+        <th>Onde fica</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Telemetria do veículo (velocidade, RPM, temperaturas, tensão etc.), códigos de falha (DTC), VIN, protocolo</td>
+        <td>Painel, sensores, diagnóstico, alertas por voz, computador de bordo</td>
+        <td>Memória durante a sessão; histórico opcional em arquivos CSV que <strong>você</strong> decide gravar</td>
+      </tr>
+      <tr>
+        <td>Perfis de veículos (apelido, motorização, combustível, preço, limites de alerta, hodômetro, manutenção)</td>
+        <td>Garagem, consumo estimado, lembretes</td>
+        <td>Banco de dados local do app</td>
+      </tr>
+      <tr>
+        <td>Foto do veículo (opcional)</td>
+        <td>Card visual do veículo</td>
+        <td>Cópia redimensionada no armazenamento interno do app</td>
+      </tr>
+      <tr>
+        <td>Localização (opcional, "Onde Estacionei")</td>
+        <td>Salvar o ponto onde o motor foi desligado</td>
+        <td>Armazenamento local do app; usada <strong>apenas com o app em uso/serviço ativo</strong> e só se você ligar o recurso</td>
+      </tr>
+      <tr>
+        <td>Endereço Bluetooth do adaptador</td>
+        <td>Reconectar ao adaptador e escolher o veículo certo</td>
+        <td>Configurações locais do app</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Permissões</h2>
+  <ul>
+    <li><strong>Bluetooth (conectar/buscar dispositivos próximos):</strong> comunicação com o adaptador OBD2. A busca BLE é declarada como <em>não usada para localização</em>.</li>
+    <li><strong>Localização (opcional):</strong> somente para "Onde Estacionei" e, no Android 8–11, porque o sistema a exige para buscar adaptadores BLE. Não há acesso à localização em segundo plano.</li>
+    <li><strong>Notificações e serviço em primeiro plano:</strong> manter a conexão com o veículo com a tela apagada e mostrar o estado da conexão.</li>
+    <li><strong>Sobrepor a outros apps (opcional, Pro):</strong> widget flutuante sobre apps de navegação.</li>
+  </ul>
+
+  <h2>Compras</h2>
+  <p>A versão <strong>Pro Vitalício</strong> é vendida pelo <strong>Google Play</strong>. O pagamento e o histórico de compras são processados pelo Google, através da Google Play Billing Library, segundo a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>. O app recebe apenas a confirmação de que a compra existe, para liberar os recursos Pro.</p>
+
+  <h2>Compartilhamento</h2>
+  <p>O app só envia algo para fora quando <strong>você</strong> usa "Compartilhar" (relatório de diagnóstico ou arquivo CSV), escolhendo o destino. Nenhum dado é vendido ou compartilhado com terceiros.</p>
+
+  <h2>Retenção e exclusão</h2>
+  <p>Os dados ficam no aparelho até você apagá-los no app (veículos, logs CSV, local salvo), limpar os dados do app nas configurações do Android ou desinstalá-lo.</p>
+
+  <h2>Crianças</h2>
+  <p>O app é destinado a motoristas adultos e não é direcionado a menores de 18 anos.</p>
+
+  <h2>Alterações</h2>
+  <p>Mudanças nesta política serão publicadas nesta página com a nova data de atualização.</p>
+
+  <hr />
+
+  <h1>Privacy Policy — MyCopilot Scanner (English)</h1>
+  <p class="meta"><strong>Last updated:</strong> December 1, 2026 &middot; <strong>Contact:</strong> <a href="mailto:mycopilotscanner@gmail.com">mycopilotscanner@gmail.com</a></p>
+
+  <p><strong>MyCopilot Scanner</strong> (<code>com.mycopilot.obdscanner</code>) reads data from your vehicle through an OBD2 (ELM327) adapter and shows it on your phone and on Android Auto.</p>
+  <ul>
+    <li><strong>We do not collect personal data on our own servers.</strong> The app's code makes no network connections and contains no ads, trackers or analytics SDKs. The only component that uses the internet is the <strong>Google Play Billing Library</strong>, required to buy Pro.</li>
+    <li>Vehicle telemetry, trouble codes, VIN, vehicle profiles, maintenance log, the optional vehicle photo, CSV logs you choose to record and the optional "Where did I park" location are stored <strong>only in the app's storage on your device</strong>.</li>
+    <li><strong>Location</strong> is optional, used only for "Where did I park" (and, on Android 8–11, because the system requires it to scan for BLE adapters). No background location access.</li>
+    <li><strong>Bluetooth</strong> is used to talk to the OBD2 adapter; BLE scanning is declared as not used to derive location.</li>
+    <li><strong>Purchases</strong> (Lifetime Pro) and purchase history are processed by <strong>Google Play</strong> (Google Play Billing Library) under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>; the app only receives the purchase status.</li>
+    <li>Data leaves the device only when <strong>you</strong> use "Share" (diagnostic report or CSV file) and pick a destination.</li>
+    <li>Delete data in the app, by clearing the app's data in Android settings, or by uninstalling it.</li>
+    <li>The app is intended for adult drivers and is not directed to children.</li>
+  </ul>
+
+</body>
+</html>
